@@ -1,4 +1,4 @@
-torch == 2.5.1+cu121
+torch == 2.8.0
 numpy == 1.26.4
 trimesh == 4.6.9
 fpsample == 0.3.3
